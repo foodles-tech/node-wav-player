@@ -1,5 +1,5 @@
 {
-  "name": "node-wav-player",
+  "name": "@foodles/node-wav-player",
   "version": "1.0.0",
   "description": "The node-wav-player is a Node.js module which allows you to play a wav file on the host computer. It supports Windows 11, MacOS X, and some Linux distros.",
   "main": "./lib/wav-player.js",
